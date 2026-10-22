@@ -6,4 +6,4 @@ It stands for **Larry's CMD & CTRL** (or **Larry's Command and Control**). It's 
 
 ### Why did I create this?
 
-It's becoming harder and harder to find home automation systems and control components that aren't tied to some company's cloud servers. TP-Link Kasa WiFi controlled relays were pretty much the end of the line for that and I needed more than just on/off controllers. So I built my own system from the ground-up, including the control components (LCC Slaves).
+It's becoming harder and harder to find home automation systems and control components that aren't tied to some company's cloud servers. TP-Link Kasa WiFi controlled relays were pretty much the end of the line for that and I needed more than just on/off controllers. So I built my own system from the ground-up, including the control components (LCC Slaves) with multiple capabilities for every device type that I've ever needed to control.
