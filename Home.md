@@ -1,4 +1,4 @@
-### Welcome to the LCC wiki!
+## Welcome to the LCC wiki!
 
 ### What is LCC?
 
