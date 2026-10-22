@@ -2,7 +2,7 @@
 
 ### What is LCC?
 
-It stands for **Larry's CMD & CTRL** (or **Larry's Command and Control**). It's my own custom multi-purpose wireless automation system for private use and is designed to work completely offline. There are absolutely no dependencies on any cloud servers or other internet-only resources. It's not strictly for home automation, either. It can also be used for business, conveyors, lighting, irrigation/sprinklers, model railroads, extreme holiday displays, you name it.
+It stands for **Larry's CMD & CTRL** (or **Larry's Command and Control**). It's my own custom multi-purpose wireless automation system for private use and is designed to work completely offline. There are absolutely no dependencies on any cloud servers or other internet resources. It's not strictly for home automation, either. It can also be used for business, conveyors, lighting, irrigation/sprinklers, model railroads, extreme holiday displays, you name it.
 
 ### Why did I create this?
 
