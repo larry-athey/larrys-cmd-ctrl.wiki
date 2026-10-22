@@ -14,4 +14,4 @@ Aside from the fact that they only work if you have an internet connection where
 
 ### Why not just fix the security flaws once and for all?
 
-That's exactly what I did by making my system run on a 100% isolated wireless network and make it painfully clear that this system is not to be exposed to the public internet.
+That's exactly what I did by making my system run on a 100% isolated wireless network and make it painfully clear that this system is not to be exposed to the public internet. If you somehow manage to convince yourself that you absolutely need to manually run this from remote, then use the VPN feature that's built into your router, they all have one or more these days.
