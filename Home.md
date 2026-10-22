@@ -10,7 +10,7 @@ It's becoming harder and harder to find automation systems and their control com
 
 ### What's the problem with cloud-based automation systems?
 
-Aside from the fact that they only work if you have an internet connection where you need to install it, they're nothing but a honey pot for anybody who recreationally tries to break into places online where they don't belong. Remote security cameras and home automation systems are still to this day being broken into regularly, as if it's somebody's hobby, and it always starts at the cloud servers that they're bound to.
+Aside from the fact that they only work if you have an internet connection where you need to install them, they're nothing but a honey pot for anybody who recreationally tries to break into places online where they don't belong. Remote security cameras and home automation systems are still to this day being broken into regularly, as if it's somebody's hobby, and it always starts at the cloud servers that they're bound to.
 
 ### Why not just fix the security flaws once and for all?
 
