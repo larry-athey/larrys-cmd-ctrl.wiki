@@ -1,6 +1,6 @@
 ### Welcome to the LCC wiki!
 
-<img width="1024" alt="image" src="https://github.com/user-attachments/assets/f91173b6-c4f5-4c3c-8ffa-45950550c3eb"><br>
+<img width="1024" alt="image" src="https://github.com/user-attachments/assets/dc70511a-6327-462d-94c8-79ad260cd517"><br>
 
 ### What is LCC?
 
