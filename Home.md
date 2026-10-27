@@ -18,6 +18,6 @@ Aside from the fact that they only work if you have an internet connection where
 
 That's exactly what I did by making my system run on a 100% isolated wireless network and make it painfully clear that this system is not to be exposed to the public internet. If you somehow manage to convince yourself that you really need to manually run this from remote, then use the VPN feature that's built into your router, they all have one or more these days. You should choose WireGuard VPN if your router supports it.
 
-*** Additional Resources
+### Additional Resources
 
 Be sure to see the additional documentation in the [Instructions](https://github.com/larry-athey/larrys-cmd-ctrl/tree/main/Instructions) directory of thie GitHub repo. The [Sound-Server](https://github.com/larry-athey/larrys-cmd-ctrl/tree/main/Sound-Server) directory also contains information that will be helpful if you are considering adding one of those to your setup.
