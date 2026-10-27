@@ -20,4 +20,4 @@ That's exactly what I did by making my system run on a 100% isolated wireless ne
 
 ### Additional Resources
 
-Be sure to see the additional documentation in the [Instructions](https://github.com/larry-athey/larrys-cmd-ctrl/tree/main/Instructions) directory of thie GitHub repo. The [Sound-Server](https://github.com/larry-athey/larrys-cmd-ctrl/tree/main/Sound-Server) directory also contains information in its README that will be helpful if you are considering adding one of those to your setup.
+Be sure to refer to the additional documentation in the [Instructions](https://github.com/larry-athey/larrys-cmd-ctrl/tree/main/Instructions) directory of thie GitHub repo. The [Sound-Server](https://github.com/larry-athey/larrys-cmd-ctrl/tree/main/Sound-Server) directory also contains information in its README that will be helpful if you are considering adding one of those to your setup.
